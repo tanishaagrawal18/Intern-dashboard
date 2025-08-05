@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "Tanisha Sharma",
+    "referralCode": "tanisha2025",
+    "totalDonations": 12500
+  },
+  {
+    "id": 2,
+    "name": "Arun Kumar",
+    "referralCode": "arun2025",
+    "totalDonations": 9800
+  },
+  {
+    "id": 3,
+    "name": "Priya Singh",
+    "referralCode": "priya2025",
+    "totalDonations": 15200
+  },
+  {
+    "id": 4,
+    "name": "Vishal Gupta",
+    "referralCode": "vishal2025",
+    "totalDonations": 7500
+  },
+  {
+    "id": 5,
+    "name": "Neha Patel",
+    "referralCode": "neha2025",
+    "totalDonations": 10500
+  }
+]

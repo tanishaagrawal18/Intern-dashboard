@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intern Dashboard</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body class="dashboard-page">
+    <div class="dashboard-container">
+        <header class="dashboard-header">
+            <h1 class="header-title">Intern Dashboard</h1>
+            <nav class="header-nav">
+                <a href="/" class="nav-link">Logout</a>
+            </nav>
+        </header>
+
+        <main class="dashboard-content">
+            <section class="user-profile card">
+                <div class="profile-header">
+                    <img src="https://i.pravatar.cc/100?u=tanisha" alt="User Avatar" class="profile-avatar">
+                    <h2 class="profile-name"></h2>
+                </div>
+                <div class="profile-details">
+                    <p>Referral Code: <span id="referral-code"></span></p>
+                </div>
+            </section>
+
+            <section class="stats card">
+                <div class="stat-item">
+                    <h3>Total Donations Raised</h3>
+                    <p class="stat-value" id="total-donations">₹0</p>
+                </div>
+            </section>
+            
+            <section class="rewards card">
+                <h2>Rewards/Unlockables</h2>
+                <ul>
+                    <li>🎉 Tier 1: Digital Certificate (unlocked)</li>
+                    <li>🚀 Tier 2: Mention in Quarterly Newsletter (target: ₹20,000)</li>
+                    <li>🌟 Tier 3: Lunch with CEO (target: ₹50,000)</li>
+                </ul>
+            </section>
+
+            <section class="leaderboard card">
+                <h2>Leaderboard</h2>
+                <ul id="leaderboard-list">
+                    </ul>
+            </section>
+        </main>
+    </div>
+    <script src="/js/main.js"></script>
+</body>
+</html>

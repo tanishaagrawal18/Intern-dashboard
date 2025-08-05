@@ -1,0 +1,12 @@
+{
+  "name": "intern-dashboard",
+  "version": "1.0.0",
+  "description": "A basic full-stack intern dashboard",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
